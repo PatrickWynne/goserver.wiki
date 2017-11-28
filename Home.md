@@ -8,5 +8,5 @@ $ go run main.exe
 
 ## To run this Go server
 
-$main.exe
+$ main.exe
 
